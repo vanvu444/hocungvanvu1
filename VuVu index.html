@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Danh sách bài học - VuVu</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    body{margin:0;font-family:system-ui;background:#f7f7f7}
+    main{padding:20px;max-width:1000px;margin:20px auto; display:none;}
+    table{width:100%;border-collapse:collapse;background:#fff;text-align:center}
+    th,td{border:1px solid #222;padding:8px}
+    th{background:yellow}
+    .section{background:red;color:yellow;font-weight:bold;text-align:center}
+    .sub-section{background:#ffff66;font-weight:bold;text-align:center}
+    a{color:blue;text-decoration:none;font-weight:bold}
+    .denied {
+      color: red;
+      font-weight: bold;
+      text-align: center;
+      margin-top: 40px;
+      font-size: 2em;
+    }
+  </style>
+</head>
+<body>
+
+<script>
+  window.onload = function() {
+    const CORRECT_PASSWORD = "1234"; // đổi mật khẩu ở đây
+    const userInput = prompt("Nhập mật khẩu:");
+    if (userInput === null) {
+      alert("Hủy đăng nhập. Truy cập bị từ chối.");
+      document.body.innerHTML = "<div class='denied'>Truy cập bị từ chối</div>";
+    } else if (userInput !== CORRECT_PASSWORD) {
+      alert("Sai mật khẩu! Truy cập bị từ chối.");
+      document.body.innerHTML = "<div class='denied'>Truy cập bị từ chối</div>";
+    } else {
+      document.querySelector("main").style.display = "block";
+    }
+  }
+</script>
+
+<main>
+  <table>
+    <tr><th>STT</th><th>TÊN BÀI HỌC</th><th>BÀI HỌC</th><th>TÀI LIỆU</th></tr>
+
+    <tr><td colspan="4" class="section">01. ÔN TẬP HÓA 10 SGK MỚI</td></tr>
+    <tr><td>1</td><td>LIVE 1 _ CÂN BẰNG PHẢN ỨNG OXI HÓA - KHỬ (VIP1)</td><td><a href="#">BÀI GIẢNG</a></td><td><a href="#">TÀI LIỆU</a></td></tr>
+    <tr><td>12</td><td>LIVE 2 _ CÂN BẰNG PHẢN ỨNG OXI HÓA - KHỬ (VIP2)</td><td><a href="#">BÀI GIẢNG</a></td><td><a href="#">TÀI LIỆU</a></td></tr>
+    <tr><td>13</td><td>LIVE 3 _ CÂN BẰNG PHẢN ỨNG OXI HÓA - KHỬ (VIP3)</td><td><a href="#">BÀI GIẢNG</a></td><td><a href="#">TÀI LIỆU</a></td></tr>
+    <tr><td>14</td><td>LIVE 4 _ PHƯƠNG PHÁP BẢO TOÀN MOL ELECTRON (VIP1)</td><td><a href="#">BÀI GIẢNG</a></td><td><a href="#">TÀI LIỆU</a></td></tr>
+    <tr><td>15</td><td>LIVE 5 _ PHƯƠNG PHÁP BẢO TOÀN MOL ELECTRON (VIP2)</td><td><a href="#">BÀI GIẢNG</a></td><td><a href="#">TÀI LIỆU</a></td></tr>
+    <tr><td>16</td><td>LIVE 6 _ BÀI KIỂM TRA TỔNG ÔN HÓA 10</td><td><a href="#">BÀI GIẢNG</a></td><td><a href="#">TÀI LIỆU</a></td></tr>
+    <tr><td>17</td><td>LIVE 7 _ PHƯƠNG PHÁP BẢO TOÀN MOL ELECTRON (VIP3)</td><td><a href="#">BÀI GIẢNG</a></td><td><a href="#">TÀI LIỆU</a></td></tr>
+    <tr><td>18</td><td>LIVE 8 _ TƯ DUY QUY ĐỔI HÓA VÔ CƠ</td><td><a href="#">BÀI GIẢNG</a></td><td><a href="#">TÀI LIỆU</a></td></tr>
+    <tr><td>19</td><td>LIVE 9 _ DANH PHÁP HỢP CHẤT VÔ CƠ</td><td><a href="#">BÀI GIẢNG</a></td><td><a href="#">TÀI LIỆU</a></td></tr>
+
+    <tr><td colspan="4" class="section">02. KSCL ĐẦU NĂM</td></tr>
+    <tr><td>21</td><td>ĐỀ 01</td><td><a href="#">BÀI GIẢNG</a></td><td><a href="#">TÀI LIỆU</a></td></tr>
+    <tr><td>22</td><td>ĐỀ 02</td><td><a href="#">BÀI GIẢNG</a></td><td><a href="#">TÀI LIỆU</a></td></tr>
+    <tr><td>23</td><td>ĐỀ 03</td><td><a href="#">BÀI GIẢNG</a></td><td><a href="#">TÀI LIỆU</a></td></tr>
+    <tr><td>24</td><td>ĐỀ 04</td><td><a href="#">BÀI GIẢNG</a></td><td><a href="#">TÀI LIỆU</a></td></tr>
+    <tr><td>25</td><td>ĐỀ 05</td><td><a href="#">BÀI GIẢNG</a></td><td><a href="#">TÀI LIỆU</a></td></tr>
+
+    <tr><td colspan="4" class="section">03. ÔN THI GIỮA HỌC KÌ I</td></tr>
+    <tr><td>27</td><td>ĐỀ SỐ 1</td><td><a href="#">BÀI GIẢNG</a></td><td><a href="#">TÀI LIỆU</a></td></tr>
+    <tr><td>28</td><td>ĐỀ SỐ 2</td><td><a href="#">BÀI GIẢNG</a></td><td><a href="#">TÀI LIỆU</a></td></tr>
+    <tr><td>29</td><td>ĐỀ TỰ LUẬN - 1</td><td><a href="#">BÀI GIẢNG</a></td><td><a href="#">TÀI LIỆU</a></td></tr>
+    <tr><td>30</td><td>ĐỀ TỰ LUẬN - 2</td><td><a href="#">BÀI GIẢNG</a></td><td><a href="#">TÀI LIỆU</a></td></tr>
+
+    <tr><td colspan="4" class="section">04. CHUYÊN ĐỀ HÓA 11</td></tr>
+    <tr><td colspan="4" class="sub-section">CHUYÊN ĐỀ 1 _ CÂN BẰNG HÓA HỌC</td></tr>
+    <tr><td>33</td><td>NGÀY 1 _ LÝ THUYẾT CÂN BẰNG HÓA HỌC</td><td><a href="https://youtu.be/JVBD9smJ7hQ?si=SeUG2dyH4GB1wRLV">BÀI GIẢNG</a></td><td><a href="https://drive.google.com/drive/folders/14F1apMSToO65c9ciDaxSvJppWI-gBc8G">TÀI LIỆU</a></td></tr>
+    <tr><td>34</td><td>NGÀY 2 _ SỰ CHUYỂN DỊCH CÂN BẰNG HÓA HỌC</td><td><a href="#">BÀI GIẢNG</a></td><td><a href="#">TÀI LIỆU</a></td></tr>
+    <tr><td>35</td><td>NGÀY 3 _ SỰ ĐIỆN LI</td><td><a href="#">BÀI GIẢNG</a></td><td><a href="#">TÀI LIỆU</a></td></tr>
+    <tr><td>36</td><td>NGÀY 4 _ ACID & BASE</td><td><a href="#">BÀI GIẢNG</a></td><td><a href="#">TÀI LIỆU</a></td></tr>
+    <tr><td>37</td><td>NGÀY 5 _ PHẢN ỨNG TRAO ĐỔI & CHUẨN ĐỘ</td><td><a href="#">BÀI GIẢNG</a></td><td><a href="#">TÀI LIỆU</a></td></tr>
+    <tr><td>38</td><td>NGÀY 6 _ BẢO TOÀN ĐIỆN TÍCH</td><td><a href="#">BÀI GIẢNG</a></td><td><a href="#">TÀI LIỆU</a></td></tr>
+    <tr><td>39</td><td>NGÀY 7 _ TỔNG ÔN CÂN BẰNG HÓA HỌC</td><td><a href="#">BÀI GIẢNG</a></td><td><a href="#">TÀI LIỆU</a></td></tr>
+
+  </table>
+</main>
+
+</body>
+</html>
